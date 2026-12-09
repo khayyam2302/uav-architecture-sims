@@ -1,0 +1,105 @@
+{
+  "assumptions": {
+    "m": 10.0,
+    "LD": 10.0,
+    "V": 22.0,
+    "eta_c": 0.65,
+    "n_rot": 4,
+    "d_rot": 0.381,
+    "FM": 0.65,
+    "eta_h": 0.85,
+    "avionics": 8.0,
+    "sensors": 18.0,
+    "comp_full": 25.0,
+    "comp_cruise": 12.0,
+    "e_b": 220.0,
+    "f_b": 0.35,
+    "dod": 0.85,
+    "reserve": 0.2,
+    "wind": 5.0,
+    "t_hover_out": 60.0,
+    "t_terminal": 90.0,
+    "t_goaround": 60.0,
+    "t_hover_ret": 30.0,
+    "t_land": 60.0
+  },
+  "powers": {
+    "P_cruise_prop": 332.0307692307693,
+    "P_hover_prop": 1663.7507892670524,
+    "P_cruise": 370.0307692307693,
+    "P_hover": 1714.7507892670524,
+    "disk_area": 0.456036731187748
+  },
+  "pack_nominal_Wh": 770.0,
+  "usable_total_Wh": 654.5,
+  "reserve_Wh": 130.9,
+  "usable_Wh": 523.6,
+  "max_radius_km": 38.63778542387824,
+  "missions": {
+    "20": {
+      "E_cruise_Wh": 197.06310634415215,
+      "E_hover_Wh": 142.8958991055877,
+      "E_total_Wh": 339.95900544973983,
+      "t_cruise_min": 31.953522149600584,
+      "t_hover_min": 5.0,
+      "remaining_at_landing_Wh": 314.54099455026017,
+      "remaining_frac_of_usable": 0.4805821154320247,
+      "endurance_min": 36.95352214960059
+    },
+    "35": {
+      "E_cruise_Wh": 344.8604361022663,
+      "E_hover_Wh": 142.8958991055877,
+      "E_total_Wh": 487.756335207854,
+      "t_cruise_min": 55.91866376180102,
+      "t_hover_min": 5.0,
+      "remaining_at_landing_Wh": 166.74366479214598,
+      "remaining_frac_of_usable": 0.25476495766561646,
+      "endurance_min": 60.91866376180102
+    },
+    "50": {
+      "E_cruise_Wh": 492.6577658603803,
+      "E_hover_Wh": 142.8958991055877,
+      "E_total_Wh": 635.553664965968,
+      "t_cruise_min": 79.88380537400145,
+      "t_hover_min": 5.0,
+      "remaining_at_landing_Wh": 18.946335034032018,
+      "remaining_frac_of_usable": 0.028947799899208582,
+      "endurance_min": 84.88380537400145
+    }
+  },
+  "definitions": "R is the one-way radius; the mission flies R out (headwind) and R back (tailwind), 2R in total, plus the hover segments; the reserve is held back from usable energy",
+  "sensitivity_max_radius_km": {
+    "lift-to-drag ratio": {
+      "8": 31.558401053234377,
+      "10": 38.63778542387824,
+      "12": 45.43221779589926,
+      "14": 51.95856313982296
+    },
+    "battery specific energy (Wh/kg)": {
+      "180": 28.975905859903207,
+      "220": 38.63778542387824,
+      "260": 48.299664987853255
+    },
+    "battery mass fraction": {
+      "0.3": 31.046308623612145,
+      "0.35": 38.63778542387824,
+      "0.4": 46.229262224144314
+    },
+    "cruise speed (m/s)": {
+      "18": 36.75965918562652,
+      "22": 38.63778542387824,
+      "26": 39.86533684480201
+    },
+    "headwind (m/s)": {
+      "0": 40.74223996766246,
+      "5": 38.63778542387824,
+      "10": 32.324421792525584
+    }
+  },
+  "airframe_max_radius_km": {
+    "Multirotor": 4.679536947929643,
+    "Quadplane": 38.63778542387824,
+    "Tiltrotor": 42.06953440539245,
+    "Tailsitter": 45.43221779589926
+  }
+}

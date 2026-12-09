@@ -1,0 +1,335 @@
+{
+  "scores": {
+    "A Multirotor, autopilot only": [
+      1.37,
+      2.0,
+      3.0,
+      1.0,
+      5.0
+    ],
+    "B Multirotor, dual-tier agile": [
+      1.37,
+      5.0,
+      5.0,
+      4.0,
+      3.0
+    ],
+    "C Fixed-wing, autopilot only": [
+      5.0,
+      2.0,
+      1.0,
+      1.0,
+      5.0
+    ],
+    "D Quadplane, autopilot only": [
+      4.09,
+      2.0,
+      3.0,
+      1.0,
+      5.0
+    ],
+    "E Quadplane, dual-tier + RTA": [
+      4.09,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "F Tailsitter, dual-tier + RTA": [
+      4.63,
+      4.0,
+      3.0,
+      4.0,
+      3.0
+    ],
+    "G End-to-end learned (multirotor)": [
+      1.37,
+      5.0,
+      4.0,
+      2.0,
+      1.0
+    ],
+    "H Tiltrotor, dual-tier + RTA": [
+      4.37,
+      4.0,
+      4.0,
+      4.0,
+      3.0
+    ]
+  },
+  "weights_base": [
+    0.25,
+    0.2,
+    0.25,
+    0.15,
+    0.15
+  ],
+  "profiles": {
+    "Baseline mission (this paper)": {
+      "weights": [
+        0.25,
+        0.2,
+        0.25,
+        0.15,
+        0.15
+      ],
+      "ranking": [
+        [
+          "E Quadplane, dual-tier + RTA",
+          4.023
+        ],
+        [
+          "H Tiltrotor, dual-tier + RTA",
+          3.941
+        ],
+        [
+          "F Tailsitter, dual-tier + RTA",
+          3.759
+        ],
+        [
+          "B Multirotor, dual-tier agile",
+          3.644
+        ],
+        [
+          "D Quadplane, autopilot only",
+          3.073
+        ],
+        [
+          "C Fixed-wing, autopilot only",
+          2.8
+        ],
+        [
+          "G End-to-end learned (multirotor)",
+          2.794
+        ],
+        [
+          "A Multirotor, autopilot only",
+          2.394
+        ]
+      ]
+    },
+    "Long-range survey": {
+      "weights": [
+        0.4,
+        0.15,
+        0.1,
+        0.2,
+        0.15
+      ],
+      "ranking": [
+        [
+          "E Quadplane, dual-tier + RTA",
+          4.036
+        ],
+        [
+          "F Tailsitter, dual-tier + RTA",
+          4.004
+        ],
+        [
+          "H Tiltrotor, dual-tier + RTA",
+          3.996
+        ],
+        [
+          "C Fixed-wing, autopilot only",
+          3.35
+        ],
+        [
+          "D Quadplane, autopilot only",
+          3.186
+        ],
+        [
+          "B Multirotor, dual-tier agile",
+          3.05
+        ],
+        [
+          "G End-to-end learned (multirotor)",
+          2.25
+        ],
+        [
+          "A Multirotor, autopilot only",
+          2.1
+        ]
+      ]
+    },
+    "Short-range precision": {
+      "weights": [
+        0.05,
+        0.25,
+        0.35,
+        0.15,
+        0.2
+      ],
+      "ranking": [
+        [
+          "B Multirotor, dual-tier agile",
+          4.269
+        ],
+        [
+          "E Quadplane, dual-tier + RTA",
+          4.005
+        ],
+        [
+          "H Tiltrotor, dual-tier + RTA",
+          3.818
+        ],
+        [
+          "F Tailsitter, dual-tier + RTA",
+          3.482
+        ],
+        [
+          "G End-to-end learned (multirotor)",
+          3.219
+        ],
+        [
+          "D Quadplane, autopilot only",
+          2.905
+        ],
+        [
+          "A Multirotor, autopilot only",
+          2.769
+        ],
+        [
+          "C Fixed-wing, autopilot only",
+          2.25
+        ]
+      ]
+    },
+    "Safety-dominated (certification)": {
+      "weights": [
+        0.2,
+        0.1,
+        0.2,
+        0.15,
+        0.35
+      ],
+      "ranking": [
+        [
+          "E Quadplane, dual-tier + RTA",
+          4.018
+        ],
+        [
+          "H Tiltrotor, dual-tier + RTA",
+          3.723
+        ],
+        [
+          "F Tailsitter, dual-tier + RTA",
+          3.577
+        ],
+        [
+          "D Quadplane, autopilot only",
+          3.518
+        ],
+        [
+          "B Multirotor, dual-tier agile",
+          3.425
+        ],
+        [
+          "C Fixed-wing, autopilot only",
+          3.3
+        ],
+        [
+          "A Multirotor, autopilot only",
+          2.975
+        ],
+        [
+          "G End-to-end learned (multirotor)",
+          2.225
+        ]
+      ]
+    },
+    "Equal weights": {
+      "weights": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "ranking": [
+        [
+          "E Quadplane, dual-tier + RTA",
+          4.018
+        ],
+        [
+          "H Tiltrotor, dual-tier + RTA",
+          3.873
+        ],
+        [
+          "F Tailsitter, dual-tier + RTA",
+          3.727
+        ],
+        [
+          "B Multirotor, dual-tier agile",
+          3.675
+        ],
+        [
+          "D Quadplane, autopilot only",
+          3.018
+        ],
+        [
+          "C Fixed-wing, autopilot only",
+          2.8
+        ],
+        [
+          "G End-to-end learned (multirotor)",
+          2.675
+        ],
+        [
+          "A Multirotor, autopilot only",
+          2.475
+        ]
+      ]
+    }
+  },
+  "maximin": {
+    "A Multirotor, autopilot only": 1.0,
+    "B Multirotor, dual-tier agile": 1.3743629558343715,
+    "C Fixed-wing, autopilot only": 1.0,
+    "D Quadplane, autopilot only": 1.0,
+    "E Quadplane, dual-tier + RTA": 4.0,
+    "F Tailsitter, dual-tier + RTA": 3.0,
+    "G End-to-end learned (multirotor)": 1.0,
+    "H Tiltrotor, dual-tier + RTA": 3.0
+  },
+  "rank1_weights_near_base": {
+    "A Multirotor, autopilot only": 0.0,
+    "B Multirotor, dual-tier agile": 0.1253,
+    "C Fixed-wing, autopilot only": 0.0002,
+    "D Quadplane, autopilot only": 0.0001,
+    "E Quadplane, dual-tier + RTA": 0.70455,
+    "F Tailsitter, dual-tier + RTA": 0.0118,
+    "G End-to-end learned (multirotor)": 0.0,
+    "H Tiltrotor, dual-tier + RTA": 0.15805
+  },
+  "rank1_weights_uniform": {
+    "A Multirotor, autopilot only": 0.0,
+    "B Multirotor, dual-tier agile": 0.29865,
+    "C Fixed-wing, autopilot only": 0.04385,
+    "D Quadplane, autopilot only": 0.02125,
+    "E Quadplane, dual-tier + RTA": 0.4484,
+    "F Tailsitter, dual-tier + RTA": 0.0849,
+    "G End-to-end learned (multirotor)": 0.0,
+    "H Tiltrotor, dual-tier + RTA": 0.10295
+  },
+  "rank1_scores_noise": {
+    "A Multirotor, autopilot only": 0.0,
+    "B Multirotor, dual-tier agile": 0.0058,
+    "C Fixed-wing, autopilot only": 0.0,
+    "D Quadplane, autopilot only": 0.0,
+    "E Quadplane, dual-tier + RTA": 0.5643,
+    "F Tailsitter, dual-tier + RTA": 0.08465,
+    "G End-to-end learned (multirotor)": 0.0,
+    "H Tiltrotor, dual-tier + RTA": 0.34525
+  },
+  "rank1_both": {
+    "A Multirotor, autopilot only": 5e-05,
+    "B Multirotor, dual-tier agile": 0.07615,
+    "C Fixed-wing, autopilot only": 0.00045,
+    "D Quadplane, autopilot only": 0.00175,
+    "E Quadplane, dual-tier + RTA": 0.4921,
+    "F Tailsitter, dual-tier + RTA": 0.10135,
+    "G End-to-end learned (multirotor)": 0.0,
+    "H Tiltrotor, dual-tier + RTA": 0.32815
+  },
+  "E_beats_H_when_C5_weight_at_least": 0.075
+}

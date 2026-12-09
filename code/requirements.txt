@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+osqp
+python-pptx
+pypdf
+# make_figures_pptx.py also needs LibreOffice (soffice), pdfcrop (TeX Live) and pdftoppm (poppler)

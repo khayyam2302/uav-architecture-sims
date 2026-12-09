@@ -1,0 +1,218 @@
+{
+  "rows": [
+    {
+      "range_m": 30.0,
+      "policy": "Fixed 15 m/s",
+      "speed_mps": 15.0,
+      "collision_prob": 0.0,
+      "collisions": 0,
+      "ci95": [
+        0.0,
+        7.377486758288227e-05
+      ],
+      "p1_margin_m": 6.39,
+      "time_per_km_s": 66.7
+    },
+    {
+      "range_m": 30.0,
+      "policy": "Fixed 10 m/s",
+      "speed_mps": 10.0,
+      "collision_prob": 0.0,
+      "collisions": 0,
+      "ci95": [
+        0.0,
+        7.377486758288227e-05
+      ],
+      "p1_margin_m": 18.86,
+      "time_per_km_s": 100.0
+    },
+    {
+      "range_m": 30.0,
+      "policy": "Cap, mean values",
+      "speed_mps": 17.7,
+      "collision_prob": 0.10186,
+      "collisions": 5093,
+      "ci95": [
+        0.09922200024426847,
+        0.1045443222633579
+      ],
+      "p1_margin_m": -2.45,
+      "time_per_km_s": 56.5
+    },
+    {
+      "range_m": 30.0,
+      "policy": "Cap, tail values (E1)",
+      "speed_mps": 15.71,
+      "collision_prob": 4e-05,
+      "collisions": 2,
+      "ci95": [
+        4.844222280198562e-06,
+        0.00014448620420425576
+      ],
+      "p1_margin_m": 4.14,
+      "time_per_km_s": 63.6
+    },
+    {
+      "range_m": 20.0,
+      "policy": "Fixed 15 m/s",
+      "speed_mps": 15.0,
+      "collision_prob": 0.49636,
+      "collisions": 24818,
+      "ci95": [
+        0.4919678214337004,
+        0.500752601239802
+      ],
+      "p1_margin_m": -3.66,
+      "time_per_km_s": 66.7
+    },
+    {
+      "range_m": 20.0,
+      "policy": "Fixed 10 m/s",
+      "speed_mps": 10.0,
+      "collision_prob": 0.0,
+      "collisions": 0,
+      "ci95": [
+        0.0,
+        7.377486758288227e-05
+      ],
+      "p1_margin_m": 8.87,
+      "time_per_km_s": 100.0
+    },
+    {
+      "range_m": 20.0,
+      "policy": "Cap, mean values",
+      "speed_mps": 13.99,
+      "collision_prob": 0.02918,
+      "collisions": 1459,
+      "ci95": [
+        0.027722101712208732,
+        0.03069289311358648
+      ],
+      "p1_margin_m": -0.66,
+      "time_per_km_s": 71.5
+    },
+    {
+      "range_m": 20.0,
+      "policy": "Cap, tail values (E1)",
+      "speed_mps": 12.27,
+      "collision_prob": 2e-05,
+      "collisions": 1,
+      "ci95": [
+        5.063560314875389e-07,
+        0.00011142777363894384
+      ],
+      "p1_margin_m": 3.79,
+      "time_per_km_s": 81.5
+    },
+    {
+      "range_m": 12.0,
+      "policy": "Fixed 15 m/s",
+      "speed_mps": 15.0,
+      "collision_prob": 1.0,
+      "collisions": 50000,
+      "ci95": [
+        0.9999262251324171,
+        1.0
+      ],
+      "p1_margin_m": -11.61,
+      "time_per_km_s": 66.7
+    },
+    {
+      "range_m": 12.0,
+      "policy": "Fixed 10 m/s",
+      "speed_mps": 10.0,
+      "collision_prob": 0.00078,
+      "collisions": 39,
+      "ci95": [
+        0.000554713212812694,
+        0.0010661330323396233
+      ],
+      "p1_margin_m": 0.88,
+      "time_per_km_s": 100.0
+    },
+    {
+      "range_m": 12.0,
+      "policy": "Cap, mean values",
+      "speed_mps": 10.1,
+      "collision_prob": 0.0011,
+      "collisions": 55,
+      "ci95": [
+        0.0008287747124422405,
+        0.001431563626392384
+      ],
+      "p1_margin_m": 0.7,
+      "time_per_km_s": 99.0
+    },
+    {
+      "range_m": 12.0,
+      "policy": "Cap, tail values (E1)",
+      "speed_mps": 8.67,
+      "collision_prob": 0.0,
+      "collisions": 0,
+      "ci95": [
+        0.0,
+        7.377486758288227e-05
+      ],
+      "p1_margin_m": 3.32,
+      "time_per_km_s": 115.3
+    },
+    {
+      "range_m": 8.0,
+      "policy": "Fixed 15 m/s",
+      "speed_mps": 15.0,
+      "collision_prob": 1.0,
+      "collisions": 50000,
+      "ci95": [
+        0.9999262251324171,
+        1.0
+      ],
+      "p1_margin_m": -15.62,
+      "time_per_km_s": 66.7
+    },
+    {
+      "range_m": 8.0,
+      "policy": "Fixed 10 m/s",
+      "speed_mps": 10.0,
+      "collision_prob": 0.98388,
+      "collisions": 49194,
+      "ci95": [
+        0.9827376048268016,
+        0.9849657068288521
+      ],
+      "p1_margin_m": -3.14,
+      "time_per_km_s": 100.0
+    },
+    {
+      "range_m": 8.0,
+      "policy": "Cap, mean values",
+      "speed_mps": 7.45,
+      "collision_prob": 4e-05,
+      "collisions": 2,
+      "ci95": [
+        4.844222280198562e-06,
+        0.00014448620420425576
+      ],
+      "p1_margin_m": 1.27,
+      "time_per_km_s": 134.2
+    },
+    {
+      "range_m": 8.0,
+      "policy": "Cap, tail values (E1)",
+      "speed_mps": 6.23,
+      "collision_prob": 0.0,
+      "collisions": 0,
+      "ci95": [
+        0.0,
+        7.377486758288227e-05
+      ],
+      "p1_margin_m": 2.9,
+      "time_per_km_s": 160.5
+    }
+  ],
+  "latency_s": {
+    "p50": 0.05000866381134397,
+    "p99": 0.14257381098153812,
+    "p999": 0.20218392449881703
+  },
+  "N_per_cell": 50000
+}
